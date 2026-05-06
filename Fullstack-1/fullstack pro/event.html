@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Event Details</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/4e6a0c5b2f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Academic Campus Event Portal</div>
+    <ul>
+        <li onclick="goBack()">← Back to Events</li>
+    </ul>
+</nav>
+
+<section class="event-hero" id="eventHero"></section>
+
+<section class="event-content">
+    
+    <div class="event-left">
+        <h2>About This Event</h2>
+        <p id="eventDescription"></p>
+
+        <h2>Event Details</h2>
+        <ul id="eventRules"></ul>
+    </div>
+
+    <div class="event-right">
+        <div class="registration-card">
+            <h3>Register Now</h3>
+
+            <!-- IMPORTANT FIXES -->
+            <form id="registrationForm" action="register.php" method="POST">
+
+                <!-- Hidden Event ID -->
+                <input type="hidden" name="event_id" id="event_id">
+
+                <input type="text" name="full_name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="tel" name="phone" placeholder="Phone Number" required>
+                <input type="text" name="department" placeholder="Department" required>
+
+                <select name="year" required>
+                    <option value="">Select Year</option>
+                    <option>1st Year</option>
+                    <option>2nd Year</option>
+                    <option>3rd Year</option>
+                    <option>4th Year</option>
+                </select>
+
+                <button type="submit">Submit Registration</button>
+            </form>
+
+        </div>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

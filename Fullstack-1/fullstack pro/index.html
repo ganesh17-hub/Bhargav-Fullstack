@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Academic Campus Event Portal</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/4e6a0c5b2f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Academic Campus Event Portal</div>
+    <ul>
+    <li onclick="showHeaderContent('events')">Events</li>
+    <li onclick="showHeaderContent('team')">Team</li>
+    <li onclick="showHeaderContent('about')">About</li>
+    <li onclick="showHeaderContent('contact')">Contact</li>
+</ul>
+</nav>
+
+<section class="hero">
+
+    <div class="hero-left">
+        <h1>Explore & Compete</h1>
+        <p>Discover technical and non-technical events</p>
+        <input type="text" id="searchInput" placeholder="Search events...">
+    </div>
+
+    <div class="hero-right" id="dynamicBox">
+        <h2>Welcome</h2>
+        <p>Select a menu item to see details here.</p>
+    </div>
+
+</section>
+
+<section class="events-grid" id="eventsContainer"></section>
+
+<footer>
+    <h2>Academic Campus Event Portal</h2>
+    <p>© 2026 Academic Campus Event Portal. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
